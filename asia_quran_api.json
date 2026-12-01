@@ -1,0 +1,64 @@
+{
+  "radios": [
+    {
+      "name": "Sawt ul Quran Radio Pakistan Live",
+      "url": "https://whmsonic.radio.gov.pk:7002/stream?type=http&nocache=12"
+    },
+    {
+      "name": "Quran Urdu Translation Live",
+      "url": "https://backup.qurango.net/radio/translation_quran_urdu"
+    },
+    {
+      "name": "Quran Bengali Translation Live",
+      "url": "https://backup.qurango.net/radio/translation_quran_bengali"
+    },
+    {
+      "name": "Quran Hindi Translation Live",
+      "url": "https://backup.qurango.net/radio/translation_quran_hindi"
+    },
+    {
+      "name": "Quran Pashto Translation Live",
+      "url": "https://backup.qurango.net/radio/translation_quran_pashto"
+    },
+    {
+      "name": "Quran Punjabi Translation Live",
+      "url": "https://backup.qurango.net/radio/translation_quran_punjabi"
+    },
+    {
+      "name": "Quran Kashmiri Translation Live",
+      "url": "https://backup.qurango.net/radio/translation_quran_kashmiri"
+    },
+    {
+      "name": "Quran Indonesian Translation Live",
+      "url": "https://backup.qurango.net/radio/translation_quran_indonesian"
+    },
+    {
+      "name": "Quran Malay Translation Live",
+      "url": "https://backup.qurango.net/radio/translation_quran_malay"
+    },
+    {
+      "name": "Quran Malayalam Translation Live",
+      "url": "https://backup.qurango.net/radio/translation_quran_malayalam"
+    },
+    {
+      "name": "Quran Tamil Translation Live",
+      "url": "https://backup.qurango.net/radio/translation_quran_tamil"
+    },
+    {
+      "name": "Quran Telugu Translation Live",
+      "url": "https://backup.qurango.net/radio/translation_quran_telugu"
+    },
+    {
+      "name": "Quran Persian Farsi Translation Live",
+      "url": "https://backup.qurango.net/radio/translation_quran_persian"
+    },
+    {
+      "name": "Quran Turkish Translation Live",
+      "url": "https://backup.qurango.net/radio/translation_quran_turkish"
+    },
+    {
+      "name": "Quran Chinese Translation Live",
+      "url": "https://backup.qurango.net/radio/translation_quran_chinese"
+    }
+  ]
+}

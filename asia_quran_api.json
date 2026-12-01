@@ -9,56 +9,8 @@
       "url": "https://backup.qurango.net/radio/tarateel"
     },
     {
-      "name": "Surah Al Baqarah Continuous Live",
-      "url": "https://backup.qurango.net/radio/albaqarah"
-    },
-    {
-      "name": "Short Tafsir Al Quran Live",
-      "url": "https://backup.qurango.net/radio/mukhtasartafsir"
-    },
-    {
-      "name": "Ruqyah Shariah Live",
-      "url": "https://backup.qurango.net/radio/roqiah"
-    },
-    {
-      "name": "Amazing Quran Recitations",
-      "url": "https://backup.qurango.net/radio/salma"
-    },
-    {
-      "name": "Mishary Rashid Alafasy Live",
-      "url": "https://backup.qurango.net/radio/mishary_alafasi"
-    },
-    {
-      "name": "Abdul Basit Abdul Samad Murattal",
-      "url": "https://backup.qurango.net/radio/abdulbasit_abdulsamad"
-    },
-    {
-      "name": "Abdul Rahman Al Sudais Live",
-      "url": "https://backup.qurango.net/radio/abdulrahman_alsudaes"
-    },
-    {
-      "name": "Saud Al Shuraim Live",
-      "url": "https://backup.qurango.net/radio/saud_alshuraim"
-    },
-    {
-      "name": "Maher Al Muaiqly Live",
-      "url": "https://backup.qurango.net/radio/maher"
-    },
-    {
-      "name": "Saad Al Ghamdi Live",
-      "url": "https://backup.qurango.net/radio/saad_alghamdi"
-    },
-    {
-      "name": "Yasser Al Dosari Live",
-      "url": "https://backup.qurango.net/radio/yasser_aldosari"
-    },
-    {
-      "name": "Qari Muhammad Siddiq Al Minshawi",
-      "url": "https://backup.qurango.net/radio/mohammed_siddiq_alminshawi"
-    },
-    {
-      "name": "Qari Mahmoud Khalil Al Hussary",
-      "url": "https://backup.qurango.net/radio/mahmoud_khalil_alhussary"
+      "name": "Translation of the Quran in urdu",
+      "url": "https://serverkw.quran-uni.com:8006/;"
     }
   ]
 }

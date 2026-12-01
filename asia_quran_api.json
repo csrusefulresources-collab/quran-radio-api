@@ -5,60 +5,60 @@
       "url": "https://whmsonic.radio.gov.pk:7002/stream?type=http&nocache=12"
     },
     {
-      "name": "Quran Urdu Translation Live",
-      "url": "https://backup.qurango.net/radio/translation_quran_urdu"
+      "name": "Makkah Live Haramain Tarateel",
+      "url": "https://backup.qurango.net/radio/tarateel"
     },
     {
-      "name": "Quran Bengali Translation Live",
-      "url": "https://backup.qurango.net/radio/translation_quran_bengali"
+      "name": "Surah Al Baqarah Continuous Live",
+      "url": "https://backup.qurango.net/radio/albaqarah"
     },
     {
-      "name": "Quran Hindi Translation Live",
-      "url": "https://backup.qurango.net/radio/translation_quran_hindi"
+      "name": "Short Tafsir Al Quran Live",
+      "url": "https://backup.qurango.net/radio/mukhtasartafsir"
     },
     {
-      "name": "Quran Pashto Translation Live",
-      "url": "https://backup.qurango.net/radio/translation_quran_pashto"
+      "name": "Ruqyah Shariah Live",
+      "url": "https://backup.qurango.net/radio/roqiah"
     },
     {
-      "name": "Quran Punjabi Translation Live",
-      "url": "https://backup.qurango.net/radio/translation_quran_punjabi"
+      "name": "Amazing Quran Recitations",
+      "url": "https://backup.qurango.net/radio/salma"
     },
     {
-      "name": "Quran Kashmiri Translation Live",
-      "url": "https://backup.qurango.net/radio/translation_quran_kashmiri"
+      "name": "Mishary Rashid Alafasy Live",
+      "url": "https://backup.qurango.net/radio/mishary_alafasi"
     },
     {
-      "name": "Quran Indonesian Translation Live",
-      "url": "https://backup.qurango.net/radio/translation_quran_indonesian"
+      "name": "Abdul Basit Abdul Samad Murattal",
+      "url": "https://backup.qurango.net/radio/abdulbasit_abdulsamad"
     },
     {
-      "name": "Quran Malay Translation Live",
-      "url": "https://backup.qurango.net/radio/translation_quran_malay"
+      "name": "Abdul Rahman Al Sudais Live",
+      "url": "https://backup.qurango.net/radio/abdulrahman_alsudaes"
     },
     {
-      "name": "Quran Malayalam Translation Live",
-      "url": "https://backup.qurango.net/radio/translation_quran_malayalam"
+      "name": "Saud Al Shuraim Live",
+      "url": "https://backup.qurango.net/radio/saud_alshuraim"
     },
     {
-      "name": "Quran Tamil Translation Live",
-      "url": "https://backup.qurango.net/radio/translation_quran_tamil"
+      "name": "Maher Al Muaiqly Live",
+      "url": "https://backup.qurango.net/radio/maher"
     },
     {
-      "name": "Quran Telugu Translation Live",
-      "url": "https://backup.qurango.net/radio/translation_quran_telugu"
+      "name": "Saad Al Ghamdi Live",
+      "url": "https://backup.qurango.net/radio/saad_alghamdi"
     },
     {
-      "name": "Quran Persian Farsi Translation Live",
-      "url": "https://backup.qurango.net/radio/translation_quran_persian"
+      "name": "Yasser Al Dosari Live",
+      "url": "https://backup.qurango.net/radio/yasser_aldosari"
     },
     {
-      "name": "Quran Turkish Translation Live",
-      "url": "https://backup.qurango.net/radio/translation_quran_turkish"
+      "name": "Qari Muhammad Siddiq Al Minshawi",
+      "url": "https://backup.qurango.net/radio/mohammed_siddiq_alminshawi"
     },
     {
-      "name": "Quran Chinese Translation Live",
-      "url": "https://backup.qurango.net/radio/translation_quran_chinese"
+      "name": "Qari Mahmoud Khalil Al Hussary",
+      "url": "https://backup.qurango.net/radio/mahmoud_khalil_alhussary"
     }
   ]
 }
